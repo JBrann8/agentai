@@ -12,5 +12,69 @@
       "email": "pending"
     },
     "error": "Error: LLM 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chff2ep11Z7KaLwoPKDsM\"}"
+  },
+  {
+    "slot": "2026-12-03",
+    "at": "2026-12-03T23:34:36.845Z",
+    "ok": false,
+    "stage": "render",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "failed",
+      "email": "pending"
+    },
+    "topic": "Kenapa Matahari Terbit dari Timur?",
+    "title": "Kenapa Matahari Terbit dari Timur?",
+    "approved": true,
+    "note": "Draft sangat baik dengan hook kuat, durasi pas 45 detik, serta visual prompt yang konsisten dan spesifik.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "Upbeat, curious, cheerful, and educational background music",
+      "description": "Penjelasan singkat dan menyenangkan tentang alasan mengapa Matahari selalu terbit dari timur ditemani kucing astronot Milo.",
+      "hashtags": [
+        "MatahariTerbit",
+        "FaktaUnik",
+        "BelajarAstronomi",
+        "AnimasiEdukasi",
+        "SainsAnak",
+        "MiloAstronot",
+        "RotasiBumi"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 5,
+          "voiceover": "Matahari, jangan kabur ke sana!",
+          "visualPrompt": "2D flat colorful vector style, cute orange cat Milo wearing a large white space helmet, pointing dramatically to the west holding an upside-down map, medium close-up shot, bright solid color background, vertical 9:16"
+        },
+        {
+          "n": 2,
+          "durationSec": 8,
+          "voiceover": "Eh, kok Bumi kita muternya aneh begini? Bikin pusing saja!",
+          "visualPrompt": "2D flat colorful vector style, cute orange cat Milo wearing a large white space helmet looking dizzy, medium shot next to a cartoon Earth with bright animated arrows showing westward rotation, vertical 9:16"
+        },
+        {
+          "n": 3,
+          "durationSec": 10,
+          "voiceover": "Sebenarnya, Bumi kita ini berputar pada porosnya dari arah barat ke timur, kawan.",
+          "visualPrompt": "2D flat colorful vector style, cute orange cat Milo wearing a large white space helmet, medium shot observing a spinning globe rotating from west to east on its axis with bright sunny rays, vertical 9:16"
+        },
+        {
+          "n": 4,
+          "durationSec": 12,
+          "voiceover": "Karena rotasi inilah kita di Bumi melihat Matahari seolah-olah terbit dari arah timur setiap pagi.",
+          "visualPrompt": "2D flat colorful vector style, cute orange cat Milo wearing a large white space helmet, wide shot looking at the sunrise horizon with glowing warm yellow and orange tones, vertical 9:16"
+        },
+        {
+          "n": 5,
+          "durationSec": 10,
+          "voiceover": "Oh, ternyata Bumi yang muter, bukan Matahari yang jalan-jalan!",
+          "visualPrompt": "2D flat colorful vector style, cute orange cat Milo wearing a large white space helmet, close-up shot smiling happily and flipping his map right-side up, cheerful atmosphere, vertical 9:16"
+        }
+      ]
+    },
+    "error": "Error: spawnSync ffmpeg ENOENT"
   }
 ]
