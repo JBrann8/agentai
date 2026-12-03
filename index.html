@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Monitor Agent Video</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--tx:#14181f;--mut:#6b7280;--bd:#e3e6eb;--ok:#15803d;--bad:#b91c1c;--run:#b45309;--ac:#2563eb;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--card:#171b22;--tx:#e8ebf0;--mut:#9aa3b0;--bd:#2a313b;--ok:#4ade80;--bad:#f87171;--run:#fbbf24;--ac:#60a5fa;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,sans-serif;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom))}
+main{max-width:860px;margin:0 auto}h1{font-size:20px;margin:0}header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+a.btn{background:var(--ac);color:#fff;text-decoration:none;padding:8px 14px;border-radius:8px;font-weight:600;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+.stat,.run{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}.stat b{display:block;font-size:22px}.stat span{color:var(--mut);font-size:12px}
+.run{margin-bottom:12px}.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}.t{font-weight:600}.m{color:var(--mut);font-size:13px}
+.badge{font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
+.ok{color:var(--ok)}.failed{color:var(--bad)}.pending,.running{color:var(--run)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.chip{font-size:12px;border:1px solid var(--bd);border-radius:6px;padding:1px 8px}
+video{width:100%;max-width:260px;border-radius:10px;background:#000;display:block;margin:8px 0}
+details{margin-top:8px}summary{cursor:pointer;color:var(--ac);font-size:14px}.sc{border-top:1px solid var(--bd);padding:8px 0;font-size:14px}.sc small{color:var(--mut);display:block}
+.err{color:var(--bad);font-size:13px;margin-top:6px;word-break:break-word}.empty{text-align:center;color:var(--mut);padding:40px 0}
+</style>
+</head>
+<body>
+<main>
+<header><div><h1>🎬 Monitor Agent Video</h1><div class="m" id="upd">Memuat…</div></div><a class="btn" id="go" target="_blank" rel="noopener">▶ Jalankan sekarang</a></header>
+<div class="stats"><div class="stat"><b id="n1">–</b><span>Total run</span></div><div class="stat"><b id="n2">–</b><span>Berhasil</span></div><div class="stat"><b id="n3">–</b><span>Gagal</span></div></div>
+<div id="list"></div>
+</main>
+<script>
+var owner=location.hostname.split(".")[0], repo=location.pathname.split("/")[1]||"";
+document.getElementById("go").href="https://github.com/"+owner+"/"+repo+"/actions/workflows/agent.yml";
+var STG=["planner","executor","reviewer","render","email"];
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function fmt(s){try{return new Date(s).toLocaleString("id-ID",{timeZone:"Asia/Jakarta"})+" WIB"}catch(e){return s}}
+function status(r){return r.ok?["ok","Berhasil"]:(r.error?["failed","Gagal"]:["running","Berjalan"])}
+function card(r){
+  var c=el("div","run"),top=el("div","top"),l=el("div"),st=status(r);
+  l.appendChild(el("div","t",r.title||r.topic||"(menunggu ide…)"));
+  l.appendChild(el("div","m",fmt(r.at)+" · slot "+r.slot));
+  top.appendChild(l);top.appendChild(el("span","badge "+st[0],st[1]));c.appendChild(top);
+  var ch=el("div","chips");
+  STG.forEach(function(k){var v=(r.stages||{})[k]||"pending";ch.appendChild(el("span","chip "+v,k+(v==="ok"?" ✓":v==="failed"?" ✗":" …")))});
+  c.appendChild(ch);
+  if(r.videoUrl){var v=el("video");v.controls=true;v.preload="none";v.playsInline=true;v.src=r.videoUrl;c.appendChild(v);
+    var a=el("a",null,"⬇ Unduh MP4");a.href=r.videoUrl;a.target="_blank";a.rel="noopener";c.appendChild(a)}
+  if(r.note)c.appendChild(el("div","m","Reviewer: "+r.note));
+  if(r.error)c.appendChild(el("div","err","Error ("+r.stage+"): "+r.error));
+  if(r.pkg){var d=el("details");d.appendChild(el("summary",null,"Naskah & prompt ("+r.pkg.scenes.length+" scene)"));
+    d.appendChild(el("div","m",(r.pkg.description||"")+" "+(r.pkg.hashtags||[]).map(function(h){return"#"+h}).join(" ")));
+    r.pkg.scenes.forEach(function(s){var b=el("div","sc");b.appendChild(el("div",null,s.n+". ("+s.durationSec+"s) "+s.voiceover));b.appendChild(el("small",null,s.visualPrompt));d.appendChild(b)});
+    c.appendChild(d)}
+  return c}
+async function load(){
+  var list=document.getElementById("list");
+  try{
+    var data=await (await fetch("data.json?t="+Date.now(),{cache:"no-store"})).json();
+    data=data.slice().reverse();
+    document.getElementById("n1").textContent=data.length;
+    document.getElementById("n2").textContent=data.filter(function(r){return r.ok}).length;
+    document.getElementById("n3").textContent=data.filter(function(r){return r.error}).length;
+    document.getElementById("upd").textContent="Diperbarui "+new Date().toLocaleTimeString("id-ID")+" · auto-refresh 60 dtk";
+    list.replaceChildren.apply(list,data.length?data.map(card):[el("div","empty","Belum ada run. Klik “Jalankan sekarang”.")]);
+  }catch(e){list.replaceChildren(el("div","empty","Gagal memuat data.json"))}
+}
+load();setInterval(load,60000);
+</script>
+</body>
+</html>
