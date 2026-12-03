@@ -1,7 +1,7 @@
 name: wa-agent
 on:
   schedule:
-    - cron: "0 1 * * *"   # tiap jam (UTC). Harian: "0 1 * * *"
+    - cron: "0 1 * * *"   # Harian jam 01:00 UTC (08:00 WIB)
   workflow_dispatch:        # tombol "Run workflow" di browser untuk tes
 permissions:
   contents: write
@@ -16,10 +16,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - name: Pasang edge-tts (suara) dan font
+      - name: Pasang ffmpeg, edge-tts (suara) dan font
         run: |
           pip install -q edge-tts
-          sudo apt-get install -y -qq fonts-dejavu-core
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
       - name: Jalankan Planner -> Executor -> Reviewer -> Email
         run: node agent.mjs
         env:
