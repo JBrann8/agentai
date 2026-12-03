@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "slot": "2026-12-03",
+    "at": "2026-12-03T23:25:30.430Z",
+    "ok": false,
+    "stage": "planner",
+    "stages": {
+      "planner": "failed",
+      "executor": "pending",
+      "reviewer": "pending",
+      "render": "pending",
+      "email": "pending"
+    },
+    "error": "Error: LLM 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chff2ep11Z7KaLwoPKDsM\"}"
+  }
+]
