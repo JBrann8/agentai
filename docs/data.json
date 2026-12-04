@@ -1,1 +1,81 @@
-[]
+[
+  {
+    "slot": "2026-12-04",
+    "at": "2026-12-04T00:59:28.445Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Alasan kenapa dompet cowok jadi tebal padahal isinya struk belanjaan tahun lalu sementara dompet cewek tipis tapi isinya kartu diskon semua",
+    "title": "Misteri Dompet Cowok Tebal",
+    "approved": true,
+    "note": "Naskah sangat baik, lucu, relatable, serta memenuhi seluruh kriteria tanpa ada emoji.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "Komedi ceria",
+      "description": "Perbedaan isi dompet antara cowok dan cewek yang bikin geleng-geleng kepala.",
+      "hashtags": [
+        "dompetcowok",
+        "faktacowok",
+        "komedilucu",
+        "ceritalucu",
+        "kebiasaanpria"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 5,
+          "speaker": "Cowok",
+          "pointLabel": "Hook Dompet Tebal",
+          "pointText": "Dompet cowok setebal kamus",
+          "voiceover": "Pernah mikir gak kenapa dompet cowok itu tebel banget padahal isinya bukan uang."
+        },
+        {
+          "n": 2,
+          "durationSec": 8,
+          "speaker": "Cewek",
+          "pointLabel": "Heran Isi Dompet",
+          "pointText": "Cewek penasaran isi dompet",
+          "voiceover": "Bentar deh, dompet kamu ini kok bisa bulet kayak bakpao sih isinya apa aja."
+        },
+        {
+          "n": 3,
+          "durationSec": 10,
+          "speaker": "Cowok",
+          "pointLabel": "Bongkar Struk Lama",
+          "pointText": "Isinya struk belanjaan lama",
+          "voiceover": "Ya kan buat berjaga-jaga, siapa tau nanti butuh lagi kan. Ini ada struk parkir tahun lalu."
+        },
+        {
+          "n": 4,
+          "durationSec": 10,
+          "speaker": "Cewek",
+          "pointLabel": "Pamer Kartu Diskon",
+          "pointText": "Dompet cewek penuh kartu member",
+          "voiceover": "Lah kalau aku mah isinya kartu diskon semua biar belanjaan jadi lebih hemat."
+        },
+        {
+          "n": 5,
+          "durationSec": 8,
+          "speaker": "Narator",
+          "pointLabel": "Arsip Sejarah",
+          "pointText": "Dompet cowok jadi arsip",
+          "voiceover": "Bisa dibilang dompet cowok itu bukan tempat uang melainkan arsip sejarah kehidupan."
+        },
+        {
+          "n": 6,
+          "durationSec": 6,
+          "speaker": "Cowok",
+          "pointLabel": "Penutup Lucu",
+          "pointText": "Kenangan masa lalu tersimpan",
+          "voiceover": "Setidaknya kenangan sama mantan aja yang dibuang, kalau struk belanjaan jangan."
+        }
+      ]
+    }
+  }
+]
