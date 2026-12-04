@@ -4,7 +4,7 @@ import { execFileSync } from "node:child_process";
 import { renderVideo } from "./render.mjs";
 
 const E = process.env;
-const MODEL = E.LLM_MODEL || "gemini-2.5-flash";
+const MODEL = E.LLM_MODEL || "gemini-3.5-flash-lite";
 const NICHE =
   E.BRAND_NICHE ||
   "fakta random, kebiasaan sehari-hari, dan obrolan ringan dua karakter (cowok vs cewek), gaya 2D flat cerah";
