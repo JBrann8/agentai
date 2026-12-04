@@ -1,1 +1,75 @@
-[]
+[
+  {
+    "slot": "2026-12-04",
+    "at": "2026-12-04T00:18:36.333Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Kenapa Matahari Terbit dari Timur?",
+    "title": "Kenapa Matahari Terbit dari Timur?",
+    "approved": true,
+    "note": "Video lolos review dengan durasi total 45 detik dan elemen visual yang konsisten.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "cheerful upbeat quirky space adventure",
+      "description": "Penjelasan seru dan menggemaskan tentang rotasi bumi dan alasan matahari terbit dari timur bersama Kiki si kucing astronot.",
+      "hashtags": [
+        "sains",
+        "edukasi",
+        "astronomi",
+        "animasi",
+        "faktaunik"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 3,
+          "voiceover": "Waduh! Kok Matahari terbenam di timur? Kiamat kah?!",
+          "visualPrompt": "2D flat vector art, vibrant bright colors, vertical 9:16. Close-up shot of cute orange cat Kiki in a tiny white astronaut helmet and red scarf, waking up with wide shocked eyes as the sun sets in the east, cosmic room background."
+        },
+        {
+          "n": 2,
+          "durationSec": 5,
+          "voiceover": "Kiki si kucing astronot panik bukan kepalang!",
+          "visualPrompt": "2D flat vector art, vibrant bright colors, vertical 9:16. Medium shot, cute orange cat Kiki in a tiny white astronaut helmet and red scarf, frantically running in panic across a starry space background with motion lines."
+        },
+        {
+          "n": 3,
+          "durationSec": 7,
+          "voiceover": "Ternyata, planet Bumi mainannya sedang berputar ke arah yang salah!",
+          "visualPrompt": "2D flat vector art, vibrant bright colors, vertical 9:16. Medium shot, cute orange cat Kiki in a tiny white astronaut helmet and red scarf, holding a spinning toy globe that is rotating backward awkwardly in a moonlit room."
+        },
+        {
+          "n": 4,
+          "durationSec": 8,
+          "voiceover": "Tenang Kiki, Bumi kita sebenarnya selalu berputar dari arah barat ke timur.",
+          "visualPrompt": "2D flat vector art, vibrant bright colors, vertical 9:16. Medium shot, cute orange cat Kiki in a tiny white astronaut helmet and red scarf, listening intently to a glowing arrow pointing from west to east on a floating digital screen."
+        },
+        {
+          "n": 5,
+          "durationSec": 7,
+          "voiceover": "Bayangkan seperti memakai jaket berzipper, gerakannya selalu dari bawah ke atas.",
+          "visualPrompt": "2D flat vector art, vibrant bright colors, vertical 9:16. Medium shot, cute orange cat Kiki in a tiny white astronaut helmet and red scarf, watching a giant floating animation of a jacket zipper moving upwards."
+        },
+        {
+          "n": 6,
+          "durationSec": 8,
+          "voiceover": "Karena rotasi inilah Matahari selalu terlihat menyapa kita dari arah timur.",
+          "visualPrompt": "2D flat vector art, vibrant bright colors, vertical 9:16. Medium shot, cute orange cat Kiki in a tiny white astronaut helmet and red scarf, smiling happily while fixing the toy globe's rotation correctly."
+        },
+        {
+          "n": 7,
+          "durationSec": 7,
+          "voiceover": "Ohh.. Bumi cuma malu-malu kucing ya!",
+          "visualPrompt": "2D flat vector art, vibrant bright colors, vertical 9:16. Close-up shot, cute orange cat Kiki in a tiny white astronaut helmet and red scarf, winking cheerfully with a bright sunrise background filling the frame."
+        }
+      ]
+    }
+  }
+]
