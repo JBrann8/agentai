@@ -90,7 +90,7 @@ async function ensureBaseStage() {
 
 async function ttsAchird(text, outFile, voiceName = VOICE) {
   const apiKey = process.env.GEMINI_API_KEY;
-  const model = process.env.TTS_MODEL || "gemini-2.5-flash";
+  const model = process.env.TTS_MODEL || "gemini-3.5-flash-lite";
   if (!apiKey) throw new Error("GEMINI_API_KEY kosong");
 
   const res = await fetch(
