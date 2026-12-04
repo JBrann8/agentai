@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "slot": "2026-12-04",
+    "at": "2026-12-04T00:37:28.663Z",
+    "ok": false,
+    "stage": "planner",
+    "stages": {
+      "planner": "failed",
+      "executor": "pending",
+      "reviewer": "pending",
+      "render": "pending",
+      "email": "pending"
+    },
+    "error": "Error: LLM 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio"
+  }
+]
