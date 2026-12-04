@@ -18,14 +18,20 @@ jobs:
         with: { node-version: 20 }
       - name: Pasang ffmpeg, edge-tts (suara) dan font
         run: |
-          pip install -q edge-tts
+          pip install --no-cache-dir -q edge-tts
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-      - name: Jalankan Planner -> Executor -> Reviewer -> Email
+          sudo apt-get install -y --no-install-recommends -qq ffmpeg fonts-dejavu-core
+      - name: Pasang Playwright & Chromium untuk animasi canvas
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Jalankan Planner -> Executor -> Reviewer -> Render -> Email
         run: node agent.mjs
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
+          TTS_MODEL: ${{ vars.TTS_MODEL }}
+          TTS_VOICE: ${{ vars.TTS_VOICE }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
           MAIL_FROM: ${{ vars.MAIL_FROM }}
