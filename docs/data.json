@@ -12,5 +12,76 @@
       "email": "pending"
     },
     "error": "Error: LLM 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio"
+  },
+  {
+    "slot": "2026-12-04",
+    "at": "2026-12-04T00:42:05.205Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Kenapa kita tidak bisa menggelitiki diri sendiri",
+    "title": "Kenapa Tidak Bisa Gelitiki Diri Sendiri",
+    "approved": true,
+    "note": "Naskah sangat baik, memenuhi semua kriteria dan siap diproduksi.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "ceria ringan",
+      "description": "Penjelasan ilmiah singkat mengenai alasan biologis mengapa manusia tidak bisa menggelitiki diri sendiri.",
+      "hashtags": [
+        "faktanya",
+        "sains",
+        "pengetahuan",
+        "tahukahkamu",
+        "edukasi"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 4,
+          "speaker": "Narator",
+          "pointLabel": "Hook Gagal",
+          "pointText": "Coba gelitiki diri sendiri",
+          "voiceover": "Pernahkah kamu mencoba menggelitiki pinggang sendiri tapi sama sekali tidak merasa geli"
+        },
+        {
+          "n": 2,
+          "durationSec": 6,
+          "speaker": "Narator",
+          "pointLabel": "Kontras Sentuhan",
+          "pointText": "Dicolek orang lain geli",
+          "voiceover": "Tapi giliran orang lain yang mencolek sedikit, kamu langsung tertawa terbahak-bahak karena tidak tahan"
+        },
+        {
+          "n": 3,
+          "durationSec": 8,
+          "speaker": "Narator",
+          "pointLabel": "Peran Cerebelum",
+          "pointText": "Otak kecil memprediksi gerakan",
+          "voiceover": "Rahasianya ada di bagian otak kecil bernama cerebelum yang bertugas memprediksi setiap gerakan tubuh kita"
+        },
+        {
+          "n": 4,
+          "durationSec": 8,
+          "speaker": "Narator",
+          "pointLabel": "Sensor Otak",
+          "pointText": "Sinyal diabaikan secara sadar",
+          "voiceover": "Sebelum tanganmu bergerak, otak sudah tahu rasa apa yang akan timbul dan langsung mematikan sensasi geli itu"
+        },
+        {
+          "n": 5,
+          "durationSec": 7,
+          "speaker": "Narator",
+          "pointLabel": "Kesimpulan",
+          "pointText": "Otak menyaring informasi tubuh",
+          "voiceover": "Hal ini dilakukan agar tubuh tidak bingung membedakan mana sentuhan luar dan mana gerakan sendiri"
+        }
+      ]
+    }
   }
 ]
