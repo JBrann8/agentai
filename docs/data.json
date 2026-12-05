@@ -77,5 +77,77 @@
         }
       ]
     }
+  },
+  {
+    "slot": "2026-12-05",
+    "at": "2026-12-05T08:35:19.894Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Kebiasaan menimbun barang tidak berguna di dalam kamar antara cowok dan cewek",
+    "title": "Kamar Penuh Barang Tak Berguna",
+    "approved": true,
+    "note": "Naskah sangat menarik, relatable, dan sudah memenuhi seluruh ketentuan peninjauan.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "ceria dan santai",
+      "description": "Perdebatan sengit tentang alasan logis di balik tumpukan kardus bekas dan botol skincare kosong yang tidak boleh dibuang.",
+      "hashtags": [
+        "kamarkusam",
+        "kebiasaancowo",
+        "kebiasaancewe",
+        "faktanyata",
+        "ngakak"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 4,
+          "speaker": "Cowok",
+          "pointLabel": "Hook Tumpukan Kardus",
+          "pointText": "Kamar penuh kardus skincare",
+          "voiceover": "Ini kamar apa gudang skincare aesthetic sih, banyak banget kotak kosong."
+        },
+        {
+          "n": 2,
+          "durationSec": 6,
+          "speaker": "Cewek",
+          "pointLabel": "Pembelaan Kotak Skincare",
+          "pointText": "Kotak berguna untuk dekorasi",
+          "voiceover": "Eh jangan salah, kotak-kotak ini suatu hari nanti pasti berguna buat dekorasi kamar."
+        },
+        {
+          "n": 3,
+          "durationSec": 6,
+          "speaker": "Cewek",
+          "pointLabel": "Menyerang Balik Sudut Cowok",
+          "pointText": "Kamar cowok penuh kardus komponen",
+          "voiceover": "Coba lihat kamar kamu sendiri, itu sudut kamar isinya tumpukan kardus komponen elektronik semua."
+        },
+        {
+          "n": 4,
+          "durationSec": 7,
+          "speaker": "Cowok",
+          "pointLabel": "Alasan Filosofis Kardus GPU",
+          "pointText": "Kardus GPU menyimpan memori",
+          "voiceover": "Beda dong, kardus GPU tahun 2018 ini menyimpan memori perjuangan gaming yang sangat mendalam."
+        },
+        {
+          "n": 5,
+          "durationSec": 6,
+          "speaker": "Narator",
+          "pointLabel": "Kesimpulan Hobi Menimbun",
+          "pointText": "Menimbun sampah adalah hobi bersama",
+          "voiceover": "Jadi intinya, menimbun barang tidak berguna dengan alasan estetika atau nostalgia itu sah sah saja."
+        }
+      ]
+    },
+    "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261205/video.mp4"
   }
 ]
