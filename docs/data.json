@@ -301,5 +301,85 @@
       ]
     },
     "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261207/video.mp4"
+  },
+  {
+    "slot": "2026-12-08",
+    "at": "2026-12-08T11:25:48.810Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Perbedaan sudut pandang antara cowok dan cewek saat melihat tumpukan pakaian bersih di kursi kamar",
+    "title": "Misteri Tumpukan Baju di Kursi",
+    "approved": true,
+    "note": "Naskah sangat rapi, relatable, dan memenuhi seluruh kriteria kelayakan.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "komedi santai akustik",
+      "description": "Perbedaan sudut pandang lucu antara cowok dan cewek saat melihat tumpukan pakaian bersih di kursi kamar.",
+      "hashtags": [
+        "faktatime",
+        "komedireceh",
+        "kamarkost",
+        "kehidupanpasangan",
+        "humorlokal"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 5,
+          "speaker": "Narator",
+          "pointLabel": "Hook Kursi Ajaib",
+          "pointText": "Kursi kamar jadi lemari darurat.",
+          "voiceover": "Kenapa tumpukan baju di kursi selalu jadi sumber perdebatan abadi antara cowok dan cewek."
+        },
+        {
+          "n": 2,
+          "durationSec": 8,
+          "speaker": "Cowok",
+          "pointLabel": "Logika Cowok",
+          "pointText": "Praktis tanpa perlu lipat.",
+          "voiceover": "Buat cowok, kursi itu lemari paling efisien. Tinggal ambil, pakai, nggak buang waktu buat melipat."
+        },
+        {
+          "n": 3,
+          "durationSec": 8,
+          "speaker": "Cewek",
+          "pointLabel": "Kecemasan Visual",
+          "pointText": "Sumber stres dan kekacauan.",
+          "voiceover": "Tapi bagi cewek, pemandangan itu bikin cemas. Tumpukan baju di kursi adalah tanda kekacauan hidup yang nyata."
+        },
+        {
+          "n": 4,
+          "durationSec": 9,
+          "speaker": "Narator",
+          "pointLabel": "Fakta Unik Baju",
+          "pointText": "Dipakai ulang tiga kali.",
+          "voiceover": "Faktanya, rata-rata orang pakai baju dari kursi minimal tiga kali sebelum benar-benar masuk keranjang cuci."
+        },
+        {
+          "n": 5,
+          "durationSec": 9,
+          "speaker": "Cowok",
+          "pointLabel": "Status Baju",
+          "pointText": "Masih bersih atau bau.",
+          "voiceover": "Padahal sering ada perdebatan kecil, ini baju masih bersih atau sudah masuk kategori bau."
+        },
+        {
+          "n": 6,
+          "durationSec": 8,
+          "speaker": "Narator",
+          "pointLabel": "Ending Komedi",
+          "pointText": "Sepakat malas membereskan.",
+          "voiceover": "Ujung-ujungnya, keduanya memilih kompak pura-pura tidak lihat dan membiarkan baju itu tetap di kursi."
+        }
+      ]
+    },
+    "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261208/video.mp4"
   }
 ]
