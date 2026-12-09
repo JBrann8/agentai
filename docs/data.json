@@ -381,5 +381,85 @@
       ]
     },
     "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261208/video.mp4"
+  },
+  {
+    "slot": "2026-12-09",
+    "at": "2026-12-09T12:07:30.275Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Alasan kenapa cowok selalu bilang otw padahal baru bangun tidur berbanding cewek yang bilang otw padahal baru mulai pilih baju",
+    "title": "Misteri Arti Kata OTW Cowok dan Cewek",
+    "approved": true,
+    "note": "Naskah sangat menarik, relatable, dan memenuhi seluruh kriteria penilaian.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "Upbeat comedic acoustic",
+      "description": "Video komedi singkat yang membahas arti sebenarnya dari kata otw antara cowok dan cewek yang sering bikin salah paham.",
+      "hashtags": [
+        "faktanya",
+        "komedi",
+        "hubungan",
+        "ngakak",
+        "storytelling"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 4,
+          "speaker": "Narator",
+          "pointLabel": "Janjian Nongkrong",
+          "pointText": "janjian nongkrong jam tujuh malam",
+          "voiceover": "Pernah kesal karena pacar bilang otw padahal aslinya belum siap sama sekali."
+        },
+        {
+          "n": 2,
+          "durationSec": 6,
+          "speaker": "Cowok",
+          "pointLabel": "OTW Cowok",
+          "pointText": "otw padahal masih rebahan",
+          "voiceover": "Kalau cowok bilang otw lewat chat, biasanya dia masih rebahan di kasur sambil pakai celana pendek."
+        },
+        {
+          "n": 3,
+          "durationSec": 6,
+          "speaker": "Cewek",
+          "pointLabel": "OTW Cewek",
+          "pointText": "otw padahal baru pilih baju",
+          "voiceover": "Sedangkan kalau cewek bilang otw, itu artinya dia baru saja membuka lemari pakaian dan masih bingung mau pakai baju apa."
+        },
+        {
+          "n": 4,
+          "durationSec": 6,
+          "speaker": "Narator",
+          "pointLabel": "Beda Durasi",
+          "pointText": "waktu persiapan sangat jauh",
+          "voiceover": "Padahal kalau dihitung secara nyata, cowok cuma butuh waktu persiapan tiga menit saja, sementara cewek butuh waktu satu jam."
+        },
+        {
+          "n": 5,
+          "durationSec": 5,
+          "speaker": "Narator",
+          "pointLabel": "Arti Sebenarnya",
+          "pointText": "otw adalah sebuah doa",
+          "voiceover": "Jadi sebenarnya, kata otw itu bukanlah sebuah penunjuk posisi saat ini."
+        },
+        {
+          "n": 6,
+          "durationSec": 5,
+          "speaker": "Narator",
+          "pointLabel": "Kesimpulan",
+          "pointText": "otw adalah doa dan harapan",
+          "voiceover": "Melainkan sebuah doa dan harapan agar kita segera bersiap untuk pergi."
+        }
+      ]
+    },
+    "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261209/video.mp4"
   }
 ]
