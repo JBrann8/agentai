@@ -461,5 +461,84 @@
       ]
     },
     "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261209/video.mp4"
+  },
+  {
+    "slot": "2026-12-10",
+    "at": "2026-12-10T14:54:45.012Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Kebiasaan menggantung handuk basah di atas kasur atau kursi kamar",
+    "title": "Drama Handuk Basah",
+    "approved": true,
+    "note": "Naskah sangat menarik, relatable, dan sudah sesuai dengan seluruh kriteria yang ditentukan.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "komedi santai",
+      "description": "Perdebatan sengit sehari-hari tentang handuk basah di kamar antara cowok santai dan cewek perfeksionis.",
+      "hashtags": [
+        "handukbasah",
+        "ceritakeseharian",
+        "debatpasangan",
+        "komedilokal"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 5,
+          "speaker": "Cowok",
+          "pointLabel": "Hook Handuk Kasur",
+          "pointText": "handuk basah di atas kasur",
+          "voiceover": "Seni dekorasi kamar tidur modern versi aku adalah meletakkan handuk basah tepat di tengah kasur."
+        },
+        {
+          "n": 2,
+          "durationSec": 7,
+          "speaker": "Cewek",
+          "pointLabel": "Reaksi Ngeri",
+          "pointText": "ancaman kelembapan kamar",
+          "voiceover": "Ini bukan seni modern tahu. Ini adalah ancaman nyata bagi ekosistem kasur kita."
+        },
+        {
+          "n": 3,
+          "durationSec": 8,
+          "speaker": "Cowok",
+          "pointLabel": "Proses Alami",
+          "pointText": "pengeringan udara terbuka",
+          "voiceover": "Nanti juga kering sendiri kena angin kamar. Namanya juga proses pengeringan alami."
+        },
+        {
+          "n": 4,
+          "durationSec": 8,
+          "speaker": "Cewek",
+          "pointLabel": "Debat Kelembapan",
+          "pointText": "lembap jadi sarang bakteri",
+          "voiceover": "Kering dari mana kalau kasurnya ikut menyerap air. Yang ada malah jadi sarang jamur dan bau apek."
+        },
+        {
+          "n": 5,
+          "durationSec": 7,
+          "speaker": "Cowok",
+          "pointLabel": "Bukan Zat Berbahaya",
+          "pointText": "cuma air biasa saja",
+          "voiceover": "Santai saja, itu kan cuma air bekas mandi bukan limbah berbahaya pabrik."
+        },
+        {
+          "n": 6,
+          "durationSec": 7,
+          "speaker": "Cewek",
+          "pointLabel": "Pasrah Mengalah",
+          "pointText": "pindah handuk dengan kecewa",
+          "voiceover": "Sudahlah, lama-lama aku bisa stress sendiri ngurusin kebiasaan kamu ini."
+        }
+      ]
+    },
+    "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261210/video.mp4"
   }
 ]
