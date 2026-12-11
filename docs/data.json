@@ -540,5 +540,19 @@
       ]
     },
     "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261210/video.mp4"
+  },
+  {
+    "slot": "2026-12-11",
+    "at": "2026-12-11T15:55:26.911Z",
+    "ok": false,
+    "stage": "planner",
+    "stages": {
+      "planner": "failed",
+      "executor": "pending",
+      "reviewer": "pending",
+      "render": "pending",
+      "email": "pending"
+    },
+    "error": "Error: LLM 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   }
 ]
