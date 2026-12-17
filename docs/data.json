@@ -888,5 +888,85 @@
       ]
     },
     "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261216/video.mp4"
+  },
+  {
+    "slot": "2026-12-17",
+    "at": "2026-12-17T06:44:50.950Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Alasan kenapa cowok selalu bilang tidak lapar saat ditanya tapi langsung menghabiskan setengah porsi makanan ceweknya berbanding cewek yang selalu pesan menu paling sedikit tapi akhirnya minta cicip semua makanan di meja",
+    "title": "Misteri Porsi Makanan Pasangan",
+    "approved": true,
+    "note": "Naskah sangat rapi, menarik, dan memenuhi semua kriteria penilaian.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "ceria dan santai",
+      "description": "Video animasi 2D yang membahas kebiasaan lucu pasangan saat memesan makanan di restoran.",
+      "hashtags": [
+        "faktanya",
+        "pasangan",
+        "kuliner",
+        "komedi",
+        "ceritacinta"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 5,
+          "speaker": "Narator",
+          "pointLabel": "Hook Makanan",
+          "pointText": "kenapa cowok selalu bilang tidak lapar",
+          "voiceover": "Pernah tidak kamu heran melihat tingkah pasangan saat memesan makanan di restoran."
+        },
+        {
+          "n": 2,
+          "durationSec": 6,
+          "speaker": "Narator",
+          "pointLabel": "Poin 1",
+          "pointText": "cowok bilang tidak lapar",
+          "voiceover": "Si cowok dengan tegas menolak memesan makanan karena mengaku masih kenyang."
+        },
+        {
+          "n": 3,
+          "durationSec": 6,
+          "speaker": "Narator",
+          "pointLabel": "Poin 2",
+          "pointText": "cewek pesan salad",
+          "voiceover": "Sebaliknya si cewek hanya memesan semangkuk salad kecil dengan alasan sedang diet ketat."
+        },
+        {
+          "n": 4,
+          "durationSec": 7,
+          "speaker": "Narator",
+          "pointLabel": "Poin 3",
+          "pointText": "makanan mulai berpindah",
+          "voiceover": "Begitu makanan datang mata sang cewek langsung melirik porsi besar milik cowoknya."
+        },
+        {
+          "n": 5,
+          "durationSec": 7,
+          "speaker": "Narator",
+          "pointLabel": "Poin 4",
+          "pointText": "cicip berujung habis",
+          "voiceover": "Alasannya hanya ingin mencicipi sedikit tapi lama kelamaan setengah porsi pindah ke piringnya."
+        },
+        {
+          "n": 6,
+          "durationSec": 6,
+          "speaker": "Narator",
+          "pointLabel": "Kesimpulan",
+          "pointText": "hukum berbagi makanan",
+          "voiceover": "Itu adalah hukum alam yang tidak tertulis dalam hubungan asmara."
+        }
+      ]
+    },
+    "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261217/video.mp4"
   }
 ]
