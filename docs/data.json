@@ -1216,5 +1216,77 @@
       ]
     },
     "error": "Error: Command failed: edge-tts --voice id-ID-ArdiNeural --text Pernah dengar kalimat tidak apa apa tapi suasananya mencekam? Ternyata artinya beda jauh antara cowok dan cewek. --write-media work/s0.mp3"
+  },
+  {
+    "slot": "2026-12-21",
+    "at": "2026-12-21T06:33:28.471Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Alasan kenapa cowok selalu punya satu kabel charger misterius yang tidak diketahui jenisnya tapi tidak pernah dibuang berbanding cewek yang selalu kehilangan kabel charger dalam waktu kurang dari seminggu",
+    "title": "Misteri Kabel Charger Cowok dan Cewek",
+    "approved": true,
+    "note": "Naskah sangat relatable dan memenuhi seluruh kriteria kelayakan tanpa ada penggunaan emoji.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "Komedi santai dengan ketukan akustik ringan",
+      "description": "Animasi 2D flat yang membahas misteri laci kabel cowok dibandingkan dengan hilangnya charger cewek.",
+      "hashtags": [
+        "faktatime",
+        "humor",
+        "gadget",
+        "kehidupan",
+        "relatable"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 4,
+          "speaker": "Cowok",
+          "pointLabel": "Laci Penuh Kabel",
+          "pointText": "kabel misterius tidak pernah dibuang",
+          "voiceover": "Pernahkah kalian sadar kenapa cowok selalu punya satu kabel misterius di laci tapi tidak pernah dibuang?"
+        },
+        {
+          "n": 2,
+          "durationSec": 5,
+          "speaker": "Cewek",
+          "pointLabel": "Panik Baterai Habis",
+          "pointText": "charger cewek selalu lenyap",
+          "voiceover": "Sementara itu para cewek selalu panik karena charger mereka lenyap dalam waktu kurang dari seminggu."
+        },
+        {
+          "n": 3,
+          "durationSec": 6,
+          "speaker": "Cowok",
+          "pointLabel": "Menawarkan Bantuan",
+          "pointText": "kabel purba tidak cocok",
+          "voiceover": "Lucunya saat cewek minta tolong, cowok dengan bangga malah menawarkan kabel dari era gadget purba yang ujungnya beda."
+        },
+        {
+          "n": 4,
+          "durationSec": 7,
+          "speaker": "Narator",
+          "pointLabel": "Fakta Unik Kabel",
+          "pointText": "hidup di dimensi lain",
+          "voiceover": "Secara ilmiah kabel charger ini sepertinya hidup di dimensi yang sama dengan kaos kaki yang sering hilang sebelah."
+        },
+        {
+          "n": 5,
+          "durationSec": 6,
+          "speaker": "Cewek",
+          "pointLabel": "Rebutan Stop Kontak",
+          "pointText": "ujungnya rebutan colokan",
+          "voiceover": "Padahal pada akhirnya kita semua tetap berakhir rebutan satu stop kontak yang sama di sudut kamar."
+        }
+      ]
+    },
+    "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261221/video.mp4"
   }
 ]
