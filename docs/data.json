@@ -1288,5 +1288,85 @@
       ]
     },
     "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261221/video.mp4"
+  },
+  {
+    "slot": "2026-12-22",
+    "at": "2026-12-22T07:08:12.112Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Alasan kenapa cowok selalu membeli barang diskon tidak berguna hanya karena harganya murah berbanding cewek yang membeli barang mahal tapi punya alasan estetika yang rumit",
+    "title": "Logika Belanja Cowok versus Cewek",
+    "approved": true,
+    "note": "Naskah sangat relevan, bebas emoji, dan memenuhi seluruh kriteria kelayakan.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "komedi santai",
+      "description": "Perbandingan lucu antara kebiasaan belanja cowok yang fokus fungsi murah dan cewek yang fokus estetika mahal.",
+      "hashtags": [
+        "belanja",
+        "komedi",
+        "cowokvscewek",
+        "faktasingkat",
+        "humorlokal"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 5,
+          "speaker": "Cowok",
+          "pointLabel": "Paket Murah",
+          "pointText": "senang beli barang diskon",
+          "voiceover": "Kenalin, master of diskon yang bangga banget sama paket murahnya."
+        },
+        {
+          "n": 2,
+          "durationSec": 8,
+          "speaker": "Cowok",
+          "pointLabel": "Alat Multifungsi",
+          "pointText": "obeng murah merangkap senter",
+          "voiceover": "Cuma sepuluh ribu rupiah, gue dapet obeng, pembuka botol, dan senter rusak dalam satu alat."
+        },
+        {
+          "n": 3,
+          "durationSec": 8,
+          "speaker": "Cewek",
+          "pointLabel": "Estetika Mahal",
+          "pointText": "lilin aromaterapi harga konser",
+          "voiceover": "Biasa aja kali. Nih lihat lilin aromaterapi seharga tiket konser buat ketenangan jiwa."
+        },
+        {
+          "n": 4,
+          "durationSec": 10,
+          "speaker": "Narator",
+          "pointLabel": "Adu Argumen",
+          "pointText": "fungsi absolut lawan estetika",
+          "voiceover": "Cowok selalu membela fungsi mutlak walau kualitas meragukan. Sebaliknya, cewek bela alasan estetika yang rumit."
+        },
+        {
+          "n": 5,
+          "durationSec": 8,
+          "speaker": "Cowok",
+          "pointLabel": "Realita Akhir",
+          "pointText": "barang berdebu di kamar",
+          "voiceover": "Tapi ujung-ujungnya dua barang ini bakal jadi pajangan berdebu di sudut kamar."
+        },
+        {
+          "n": 6,
+          "durationSec": 6,
+          "speaker": "Cewek",
+          "pointLabel": "Kesimpulan",
+          "pointText": "sama-sama korban belanja",
+          "voiceover": "Bener juga ya, kita emang sama-sama korban diskon."
+        }
+      ]
+    },
+    "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261222/video.mp4"
   }
 ]
