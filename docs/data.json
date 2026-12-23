@@ -1368,5 +1368,86 @@
       ]
     },
     "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261222/video.mp4"
+  },
+  {
+    "slot": "2026-12-23",
+    "at": "2026-12-23T06:42:07.199Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Alasan kenapa cowok selalu mendadak hafal semua lirik lagu indie saat karaoke berbanding cewek yang selalu hafal koreografi dance K-pop secara mendadak",
+    "title": "Keahlian Tersembunyi Saat Karaoke",
+    "approved": true,
+    "note": "Naskah sangat baik, memenuhi semua kriteria review tanpa ada pelanggaran aturan.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "Upbeat ceria dan santai",
+      "description": "Video animasi komedi singkat tentang perbedaan cowok dan cewek saat karaoke.",
+      "hashtags": [
+        "karaoke",
+        "faktanya",
+        "komedi",
+        "indie",
+        "kpop",
+        "ngakak"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 5,
+          "speaker": "Narator",
+          "pointLabel": "Masuk Karaoke",
+          "pointText": "Masuk ruang karaoke santai",
+          "voiceover": "Pernah sadar tidak, ada kekuatan gaib yang mendadak aktif saat kita masuk ruang karaoke?"
+        },
+        {
+          "n": 2,
+          "durationSec": 8,
+          "speaker": "Cowok",
+          "pointLabel": "Mode Indie",
+          "pointText": "Cowok hafal lirik indie",
+          "voiceover": "Cowok yang biasanya pendiam bisa mendadak jadi vokalis band indie dengan suara serak basah penuh penghayatan."
+        },
+        {
+          "n": 3,
+          "durationSec": 8,
+          "speaker": "Cewek",
+          "pointLabel": "Mode K-Pop",
+          "pointText": "Cewek hafal koreografi K-pop",
+          "voiceover": "Sementara cewek yang awalnya duduk manis langsung berubah jadi idol K-pop dengan gerakan dance yang sangat sinkron."
+        },
+        {
+          "n": 4,
+          "durationSec": 8,
+          "speaker": "Narator",
+          "pointLabel": "Saling Heran",
+          "pointText": "Bakat tersembunyi muncul",
+          "voiceover": "Padahal di kehidupan sehari-hari, tidak pernah sekalipun mereka menunjukkan bakat tersembunyi ini."
+        },
+        {
+          "n": 5,
+          "durationSec": 9,
+          "speaker": "Narator",
+          "pointLabel": "Bertukar Peran",
+          "pointText": "Bertukar peran jadi kacau",
+          "voiceover": "Begitu mencoba bertukar peran di lagu berikutnya, yang terjadi malah kekacauan total yang mengundang tawa."
+        },
+        {
+          "n": 6,
+          "durationSec": 7,
+          "speaker": "Narator",
+          "pointLabel": "Penutup",
+          "pointText": "Karaoke tempat bebas stres",
+          "voiceover": "Yah, namanya juga cara asik buat melepas penat setelah seminggu sibuk bekerja."
+        }
+      ]
+    },
+    "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261223/video.mp4"
   }
 ]
