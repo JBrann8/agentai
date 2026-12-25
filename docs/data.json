@@ -1530,5 +1530,85 @@
       ]
     },
     "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261224/video.mp4"
+  },
+  {
+    "slot": "2026-12-25",
+    "at": "2026-12-25T07:10:01.542Z",
+    "ok": false,
+    "stage": "render",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "failed",
+      "email": "pending"
+    },
+    "topic": "Alasan kenapa cowok selalu punya hobi baru yang ekstrem setiap tiga bulan sekali berbanding cewek yang hobi scroll marketplace tengah malam",
+    "title": "Hobi Baru Cowok vs Keranjang Belanja Cewek",
+    "approved": true,
+    "note": "Naskah sangat baik, memenuhi seluruh syarat ketentuan tanpa ada pelanggaran.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "Upbeat komedi santai",
+      "description": "Perbandingan lucu antara hobi ekstrem cowok dan kebiasaan belanja online cewek yang bikin dompet menangis.",
+      "hashtags": [
+        "hobibaru",
+        "belanjaonline",
+        "komedi",
+        "faktalucu",
+        "ceritapasangan"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 5,
+          "speaker": "Cowok",
+          "pointLabel": "Hobi Ekstrem",
+          "pointText": "beli alat pancing mahal",
+          "voiceover": "Kenalin nih alat pancing baru, siap buat taklukin samudra."
+        },
+        {
+          "n": 2,
+          "durationSec": 5,
+          "speaker": "Cewek",
+          "pointLabel": "Paket Misterius",
+          "pointText": "tumpukan paket belanja online",
+          "voiceover": "Samudra apa rumah kita kan jauh dari pantai, coba lihat paketku lebih berguna."
+        },
+        {
+          "n": 3,
+          "durationSec": 7,
+          "speaker": "Narator",
+          "pointLabel": "Algoritma Cowok",
+          "pointText": "korban algoritma media sosial",
+          "voiceover": "Usut punya usut para cowok gampang tergiur hobi ekstrem karena racun dari beranda media sosial."
+        },
+        {
+          "n": 4,
+          "durationSec": 7,
+          "speaker": "Narator",
+          "pointLabel": "Khilaf Cewek",
+          "pointText": "check-out tengah malam",
+          "voiceover": "Sementara para cewek hobi scroll keranjang belanjaan sampai subuh karena khilaf diskon kilat."
+        },
+        {
+          "n": 5,
+          "durationSec": 6,
+          "speaker": "Cowok",
+          "pointLabel": "Dompet Menipis",
+          "pointText": "saldo akhir bulan kritis",
+          "voiceover": "Tapi kalau dipikir-pikir kenapa dompet kita sama-sama tipis ya."
+        },
+        {
+          "n": 6,
+          "durationSec": 5,
+          "speaker": "Cewek",
+          "pointLabel": "Sadar Diri",
+          "pointText": "korban gengsi dan diskon",
+          "voiceover": "Ya karena kita sama-sama korban lapar mata."
+        }
+      ]
+    },
+    "error": "Error: Command failed: edge-tts --voice id-ID-ArdiNeural --text Samudra apa rumah kita kan jauh dari pantai, coba lihat paketku lebih berguna. --write-media work/s1.mp3"
   }
 ]
