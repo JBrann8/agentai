@@ -1761,5 +1761,85 @@
       ]
     },
     "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261227/video.mp4"
+  },
+  {
+    "slot": "2026-12-28",
+    "at": "2026-12-28T07:33:18.261Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Alasan kenapa cowok selalu tidur pakai kaos oblong sobek legendaris berbanding cewek yang selalu pakai piyama set lengkap bermotif lucu setiap malam",
+    "title": "Misteri Kaos Oblong Sobek VS Piyama Aesthetic",
+    "approved": true,
+    "note": "Naskah sangat relatable, bersih dari emoji, dan memenuhi seluruh kriteria kelayakan reviewer.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "lofi santai komedik",
+      "description": "Perbandingan kocak antara kaos oblong sobek cowok dan piyama set aesthetic cewek saat tidur malam.",
+      "hashtags": [
+        "faktatidur",
+        "kaosoblong",
+        "piyamaset",
+        "kebiasaanunik",
+        "komedilokal"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 5,
+          "speaker": "Cowok",
+          "pointLabel": "Kaos Oblong Sakti",
+          "pointText": "kaos bolong paling adem",
+          "voiceover": "Kenapa ya cowok selalu setia pakai kaos oblong sobek legendaris buat tidur?"
+        },
+        {
+          "n": 2,
+          "durationSec": 8,
+          "speaker": "Cewek",
+          "pointLabel": "Piyama Set Lucu",
+          "pointText": "piyama aesthetic serba senada",
+          "voiceover": "Sementara cewek rela beli piyama set lengkap bermotif lucu demi estetika kamar tidur."
+        },
+        {
+          "n": 3,
+          "durationSec": 9,
+          "speaker": "Narator",
+          "pointLabel": "Penjelasan Ilmiah",
+          "pointText": "kain usang lebih nyaman",
+          "voiceover": "Secara ilmiah, kain katun yang sudah usang dan sering dicuci justru memiliki tekstur yang jauh lebih lembut dan breathable."
+        },
+        {
+          "n": 4,
+          "durationSec": 9,
+          "speaker": "Cowok",
+          "pointLabel": "Debat Santai",
+          "pointText": "standar pakaian tidur",
+          "voiceover": "Makanya kaos bolong di bagian ketiak itu bukan jorok, tapi inovasi tingkat tinggi untuk sirkulasi udara."
+        },
+        {
+          "n": 5,
+          "durationSec": 9,
+          "speaker": "Cewek",
+          "pointLabel": "Estetika Tidur",
+          "pointText": "tetap harus keliatan rapi",
+          "voiceover": "Tapi kan pakai piyama matching bikin mood naik pas bangun tidur dan keliatan rapi kalau ada paket datang."
+        },
+        {
+          "n": 6,
+          "durationSec": 7,
+          "speaker": "Narator",
+          "pointLabel": "Tidur Nyenyak",
+          "pointText": "nyenyak dengan gaya sendiri",
+          "voiceover": "Yah, pada akhirnya beda gaya tetap tujuannya satu, sama-sama mendengkur pulas sampai pagi."
+        }
+      ]
+    },
+    "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261228/video.mp4"
   }
 ]
