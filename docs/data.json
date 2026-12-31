@@ -1993,5 +1993,85 @@
       ]
     },
     "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261230/video.mp4"
+  },
+  {
+    "slot": "2026-12-31",
+    "at": "2026-12-31T07:30:45.801Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Alasan kenapa cowok selalu menolak minta tolong saat merakit perabot rumah tangga baru berbanding cewek yang langsung membaca buku manual dari halaman pertama",
+    "title": "Mitos Gengsi Merakit Perabot",
+    "approved": true,
+    "note": "Naskah sudah memenuhi semua kriteria kualitas dengan hook yang kuat dan tanpa penggunaan emoji.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "komedi santai akustik",
+      "description": "Animasi 2D flat yang menceritakan perdebatan lucu antara cowok yang gengsi membaca manual perabot rumah dan cewek yang mengandalkan logika.",
+      "hashtags": [
+        "faktanyatong",
+        "perabotrumah",
+        "komedipasutri",
+        "ceritalucu",
+        "lelakigengsi"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 5,
+          "speaker": "Narator",
+          "pointLabel": "Hook Gengsi",
+          "pointText": "Pria pantang baca buku manual",
+          "voiceover": "Kenapa ya cowok selalu gengsi baca buku manual waktu merakit perabot baru?"
+        },
+        {
+          "n": 2,
+          "durationSec": 7,
+          "speaker": "Cowok",
+          "pointLabel": "Aksi Tanpa Petunjuk",
+          "pointText": "Merakit meja tanpa panduan",
+          "voiceover": "Buat apa baca kertas petunjuk kalau pakai insting saja sudah pasti bisa."
+        },
+        {
+          "n": 3,
+          "durationSec": 8,
+          "speaker": "Cewek",
+          "pointLabel": "Logika Praktis",
+          "pointText": "Cewek baca buku manual",
+          "voiceover": "Makanya baca dulu dari halaman pertama supaya tidak salah pasang komponen."
+        },
+        {
+          "n": 4,
+          "durationSec": 8,
+          "speaker": "Cowok",
+          "pointLabel": "Baut Sisa Misterius",
+          "pointText": "Meja goyah ada sisa baut",
+          "voiceover": "Kok mejanya jadi goyah begini ya, terus ini sisa tiga baut buat apa."
+        },
+        {
+          "n": 5,
+          "durationSec": 8,
+          "speaker": "Cewek",
+          "pointLabel": "Pamer Instruksi",
+          "pointText": "Menunjuk halaman manual",
+          "voiceover": "Tuh kan sudah kubilang, di halaman tiga jelas tertulis posisi bautnya harus di sini."
+        },
+        {
+          "n": 6,
+          "durationSec": 7,
+          "speaker": "Narator",
+          "pointLabel": "Puncak Pasrah",
+          "pointText": "Akhirnya panggil tukang",
+          "voiceover": "Sudah berdebat panjang, ujung-ujungnya tetap saja harus panggil tukang profesional."
+        }
+      ]
+    },
+    "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20261231/video.mp4"
   }
 ]
