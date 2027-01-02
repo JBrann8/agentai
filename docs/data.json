@@ -2153,5 +2153,76 @@
       ]
     },
     "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20270101/video.mp4"
+  },
+  {
+    "slot": "2027-01-02",
+    "at": "2027-01-02T07:19:01.150Z",
+    "ok": true,
+    "stage": "done",
+    "stages": {
+      "planner": "ok",
+      "executor": "ok",
+      "reviewer": "ok",
+      "render": "ok",
+      "email": "ok"
+    },
+    "topic": "Alasan kenapa cowok selalu mengecek isi kulkas berulang kali dalam waktu sepuluh menit dengan harapan ada makanan baru yang muncul secara misterius berbanding cewek yang langsung tahu apa isi kulkas tanpa harus membukanya",
+    "title": "Misteri Isi Kulkas",
+    "approved": true,
+    "note": "Naskah sangat relatable, bersih dari emoji, dan siap diproduksi.",
+    "pkg": {
+      "style": "2D flat berwarna cerah",
+      "musicMood": "ceria dan santai",
+      "description": "Animasi komedi singkat tentang kebiasaan unik cowok saat mengecek isi kulkas berulang kali dengan harapan menemukan makanan baru secara ajaib.",
+      "hashtags": [
+        "faktacowok",
+        "anakkulkas",
+        "humorlokal",
+        "videolucu"
+      ],
+      "scenes": [
+        {
+          "n": 1,
+          "durationSec": 5,
+          "speaker": "Cowok",
+          "pointLabel": "Buka Kulkas",
+          "pointText": "Cuma ada air putih.",
+          "voiceover": "Kenapa ya cowok suka banget buka kulkas padahal tahu isinya kosong."
+        },
+        {
+          "n": 2,
+          "durationSec": 7,
+          "speaker": "Cowok",
+          "pointLabel": "Berharap Keajaiban",
+          "pointText": "Dua menit buka lagi.",
+          "voiceover": "Padahal baru ditutup dua menit lalu, tapi tetap berharap ada makanan baru yang muncul secara misterius."
+        },
+        {
+          "n": 3,
+          "durationSec": 8,
+          "speaker": "Cewek",
+          "pointLabel": "Kehadiran Cewek",
+          "pointText": "Cewek langsung tahu isi.",
+          "voiceover": "Beda banget sama cewek yang langsung paham isi kulkas tanpa perlu repot membukanya berkali-kali."
+        },
+        {
+          "n": 4,
+          "durationSec": 9,
+          "speaker": "Cowok",
+          "pointLabel": "Logika Kulkas",
+          "pointText": "Kulkas bukan mesin ajaib.",
+          "voiceover": "Jelas saja kulkas tidak bisa memproduksi makanan sendiri secara instan kalau tidak diisi."
+        },
+        {
+          "n": 5,
+          "durationSec": 8,
+          "speaker": "Narator",
+          "pointLabel": "Penutup Komedi",
+          "pointText": "Buka kulkas lagi.",
+          "voiceover": "Tapi anehnya, habis diingetin pun cowok bakal tetap buka kulkas untuk ketiga kalinya."
+        }
+      ]
+    },
+    "videoUrl": "https://github.com/JBrann8/agentai/releases/download/v20270102/video.mp4"
   }
 ]
